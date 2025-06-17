@@ -128,16 +128,9 @@
    "additionalProperties": false,
    "properties": {
     "EncryptionMode": {
-     "enum": [
-      "SSE_KMS",
-      "SSE_S3"
-     ],
      "type": "string"
     },
     "KmsKeyArn": {
-     "maxLength": 2048,
-     "minLength": 1,
-     "pattern": "arn:(aws[a-zA-Z-]*)?:kms:[a-z]{2,4}(-[a-z]{2,4})?-[a-z]+-\\d{1}:\\d{12}:key/[\\w\\-\\/]+",
      "type": "string"
     }
    },
@@ -195,14 +188,12 @@
       "format": "AWS::EC2::SecurityGroup.Id",
       "type": "string"
      },
-     "maxItems": 5,
      "type": "array"
     },
     "SubnetIds": {
      "items": {
       "type": "string"
      },
-     "maxItems": 16,
      "type": "array"
     },
     "VpcId": {
@@ -287,8 +278,6 @@
    "items": {
     "$ref": "#/definitions/ResourceToTag"
    },
-   "maxItems": 1,
-   "minItems": 1,
    "type": "array",
    "uniqueItems": true
   },
@@ -296,8 +285,6 @@
    "$ref": "#/definitions/RunConfig"
   },
   "RuntimeVersion": {
-   "maxLength": 1024,
-   "minLength": 1,
    "type": "string"
   },
   "Schedule": {
