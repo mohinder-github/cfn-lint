@@ -112,6 +112,8 @@
      "type": "object"
     },
     "EphemeralStorage": {
+     "maximum": 5120,
+     "minimum": 1024,
      "type": "integer"
     },
     "MemoryInMB": {
